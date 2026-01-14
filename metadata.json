@@ -1,0 +1,8 @@
+{
+  "name": "AI Life Flow",
+  "description": "An AI-powered emergency transit system for ambulances, featuring signal preemption, dynamic routing, and driver-to-driver communication to secure the Golden Hour.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
